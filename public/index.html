@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Campus Lost and Found</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header><a class="brand" href="/">Campus Lost &amp; Found</a><nav id="nav" aria-label="Main"></nav></header>
+  <main>
+    <p id="message" role="status" aria-live="polite"></p>
+    <h1>Lost something on campus?</h1>
+    <p>Search the latest reports or add your own.</p>
+    <form id="search" class="filters" role="search">
+      <label>Keyword <input name="q" maxlength="80" placeholder="e.g. wallet"></label>
+      <label>Type <select name="type"><option value="">All</option><option value="lost">Lost</option><option value="found">Found</option></select></label>
+      <label>Category <select name="category"><option value="">All</option></select></label>
+      <label>Location <input name="location" maxlength="80"></label>
+      <label>Sort by date <select name="sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label>
+      <button>Search</button>
+    </form>
+    <section aria-labelledby="recent"><h2 id="recent">Recently reported items</h2><div id="items" class="grid"></div></section>
+  </main>
+  <footer>Web Technology and Internet Programming project</footer>
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Item details | Campus Lost and Found</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header><a class="brand" href="/">Campus Lost &amp; Found</a><nav id="nav" aria-label="Main"></nav></header>
+  <main>
+    <p id="message" role="status" aria-live="polite"></p>
+    <article id="detail" class="card"></article>
+    <form id="claim" class="card" hidden><h2>Submit a claim</h2>
+      <p>For a found item, explain how you can prove it is yours. For a lost item, say where you found it. The listing owner will see your name, email and message.</p>
+      <label>Message (10 to 500 characters) <textarea name="message" required minlength="10" maxlength="500" rows="4"></textarea></label>
+      <button>Send claim</button></form>
+  </main>
+  <footer>Web Technology and Internet Programming project</footer>
+  <script type="module" src="/js/item.js"></script>
+</body>
+</html>

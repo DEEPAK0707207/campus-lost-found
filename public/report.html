@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Report item | Campus Lost and Found</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header><a class="brand" href="/">Campus Lost &amp; Found</a><nav id="nav" aria-label="Main"></nav></header>
+  <main>
+    <p id="message" role="status" aria-live="polite"></p>
+    <h1 id="heading">Report an item</h1>
+    <form id="report" class="card">
+      <label>Listing type <select name="type" required><option value="lost">I lost this</option><option value="found">I found this</option></select></label>
+      <label>Item name <input name="name" required maxlength="80"></label>
+      <label>Category <select name="category" required></select></label>
+      <label>Description <textarea name="description" required maxlength="500" rows="4"></textarea></label>
+      <label>Location <input name="location" required maxlength="80"></label>
+      <label>Date lost or found <input type="date" name="date" required></label>
+      <label>Image (optional, under 1 MB) <input type="file" id="image" accept="image/png,image/jpeg,image/webp"></label>
+      <button>Save listing</button>
+    </form>
+  </main>
+  <footer>Web Technology and Internet Programming project</footer>
+  <script type="module" src="/js/report.js"></script>
+</body>
+</html>

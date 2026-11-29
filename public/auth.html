@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | Campus Lost and Found</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header><a class="brand" href="/">Campus Lost &amp; Found</a><nav id="nav" aria-label="Main"></nav></header>
+  <main>
+    <p id="message" role="status" aria-live="polite"></p>
+    <section class="two">
+      <form id="login" class="card"><h2>Log in</h2>
+        <label>Email <input type="email" name="email" required autocomplete="email"></label>
+        <label>Password <input type="password" name="password" required autocomplete="current-password"></label>
+        <button>Log in</button></form>
+      <form id="register" class="card"><h2>Register</h2>
+        <label>Name <input name="name" required maxlength="60" autocomplete="name"></label>
+        <label>Email <input type="email" name="email" required autocomplete="email"></label>
+        <label>Password (8+ characters) <input type="password" name="password" required minlength="8" maxlength="72" autocomplete="new-password"></label>
+        <button>Create account</button></form>
+    </section>
+  </main>
+  <footer>Web Technology and Internet Programming project</footer>
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>
