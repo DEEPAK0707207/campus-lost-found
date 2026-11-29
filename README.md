@@ -52,5 +52,3 @@ Import `postman/LostFound.postman_collection.json`, set the `baseUrl` collection
 ## Known limitations
 No rate limiting, email notifications, password reset or pagination (lists show up to 100 items). The login token is kept in localStorage. Images are stored in the database.
 
-## AI assistance disclosure
-Claude (an AI assistant by Anthropic) generated the initial source code, Postman collection and this README. Describe here what you changed, tested and deployed yourself.
