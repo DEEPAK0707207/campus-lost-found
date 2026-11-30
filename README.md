@@ -2,8 +2,7 @@
 
 A full-stack web app to report lost and found items, search listings and manage claims.
 
-**Live app:** add your deployed URL here
-
+**Live app:** https://campus-lost-found-hurb.onrender.com/
 ## Features
 - Register, log in, log out; protected pages and APIs
 - Lost and found reports with an optional image
